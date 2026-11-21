@@ -22,7 +22,7 @@ body::after {
     height: 100%;
 }
 
-.background-video{
+.background-video {
     position: fixed;
     top: 0;
     left: 0;
@@ -48,7 +48,7 @@ body::after {
 .container {
     width: 100%;
     display: flex;
-    justify-content: center;
+    justify-content: left;
 }
 
 .weather-card {
@@ -64,6 +64,7 @@ body::after {
     border: 1px solid rgba(255, 255, 255, 0.12);
     box-shadow: 0 15px 45px rgba(0, 0, 0, 0.55);
     color: white;
+    margin: 100px;
 }
 
 .header {
@@ -218,11 +219,11 @@ body::after {
     font-weight: 500;
 }
 
-#suggestions li:hover{
+#suggestions li:hover {
     background: #b5b3b3;
 }
 
-#suggestions :empty{
+#suggestions :empty {
     display: none;
 }
 
@@ -274,10 +275,10 @@ body::after {
     margin-bottom: 10px;
 }
 
-#town ,
+#town,
 #country {
     font-weight: 400;
-} 
+}
 
 .weather-info h1 {
     font-size: 60px;
@@ -403,6 +404,22 @@ body::after {
 
 #lastUpdate {
     color: rgb(255, 255, 255);
+}
+
+.map {
+    width: 550px;
+    min-height: 600px;
+    height: auto;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.179);
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(30px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.55);
+    color: white;
+    margin: 100px;
 }
 
 @media (max-width: 480px) {
